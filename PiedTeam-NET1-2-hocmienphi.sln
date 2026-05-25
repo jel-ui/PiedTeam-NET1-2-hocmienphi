@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1-2-hocmienphi.api", "PiedTeam-NET1-2-hocmienphi.api\PiedTeam-NET1-2-hocmienphi.api.csproj", "{D5FE5EAF-3326-4033-B516-51E325D5035E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1-2-hocmienphi.service", "PiedTeam-NET1-2-hocmienphi.service\PiedTeam-NET1-2-hocmienphi.service.csproj", "{102FCC7A-C4EC-4656-A99F-3AF1EFDE61BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1-2-hocmienphi.repository", "PiedTeam-NET1-2-hocmienphi.repository\PiedTeam-NET1-2-hocmienphi.repository.csproj", "{3A5D8A5D-B39A-4551-BF66-A9137195AB53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5FE5EAF-3326-4033-B516-51E325D5035E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5FE5EAF-3326-4033-B516-51E325D5035E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5FE5EAF-3326-4033-B516-51E325D5035E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5FE5EAF-3326-4033-B516-51E325D5035E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{102FCC7A-C4EC-4656-A99F-3AF1EFDE61BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{102FCC7A-C4EC-4656-A99F-3AF1EFDE61BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{102FCC7A-C4EC-4656-A99F-3AF1EFDE61BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{102FCC7A-C4EC-4656-A99F-3AF1EFDE61BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A5D8A5D-B39A-4551-BF66-A9137195AB53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A5D8A5D-B39A-4551-BF66-A9137195AB53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A5D8A5D-B39A-4551-BF66-A9137195AB53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A5D8A5D-B39A-4551-BF66-A9137195AB53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
